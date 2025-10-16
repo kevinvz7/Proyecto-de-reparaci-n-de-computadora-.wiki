@@ -1,0 +1,1 @@
+En este proyecto tuve que hacerlo con un compañero, el proyecto consistía en hacer un plano en Visio estudio incluyendo imágenes y editando como quedarían los cables por las aulas, un presupuesto detallado intentando gastar lo menos posible y como lo íbamos a logar cablear todas las computadoras del sector de informática de la escuela.
